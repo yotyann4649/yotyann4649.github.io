@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yotyann4649.github.io/sitemap.xml
+Sitemap: https://sankagami.com/sitemap.xml
